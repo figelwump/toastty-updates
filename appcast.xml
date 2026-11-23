@@ -6,6 +6,20 @@
         <description>Toastty Sparkle update feed.</description>
         <language>en</language>
         <item>
+            <title>Version 0.10.0</title>
+            <pubDate>Mon, 23 Nov 2026 06:24:29 +0000</pubDate>
+            <link>https://github.com/figelwump/toastty/releases/tag/v0.10.0</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/figelwump/toastty/releases</sparkle:fullReleaseNotesLink>
+            <description>&lt;h3&gt;Toasty the Coordinator&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Toasty the coordinator!&lt;/strong&gt; Toasty can start tasks and assign a model/effort level, follow their progress, and bring you decisions. Open its Mac chat with &lt;code&gt;Cmd+Shift+K&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;The coordinator is proactive and customizable: it can detect when tasks are stuck or blocked and unblock them, help move along a complex release, and even automatically merge PRs according to rules you specify.&lt;/li&gt;&lt;li&gt;It&amp;#x27;s self-improving: it can analyze your sessions daily and suggest improvements in your process to remove friction and bottlenecks.&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Tasks&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Tasks encapsulate the full end to end cycle for a work item: shaping/ideation, worktree creation and implementation, PRs, code review, testing, and verficiation.&lt;/li&gt;&lt;li&gt;Through the CLI support, tasks can message each other, wait on the status of another task, inspect another task, etc.&lt;/li&gt;&lt;li&gt;Tasks can also be nested, so you can have tasks that create other tasks, monitor their progress, and ensure the subtasks all complete and provide verification proof.&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;External agent support&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;With tasks and the coordinator, you can now also use an external agent like Grok Bot, Dot, Duet, etc to manage/monitor/create tasks via the Toastty CLI.&lt;/li&gt;&lt;li&gt;Toastty now has built in webhooks that can be invoked on certain task events. For example, you could setup a webhook for a Grok Bot routine that will regularly update Grok Bot on task status updates.&lt;/li&gt;&lt;li&gt;This allows you to use 3rd party agents as your &amp;quot;outer loop&amp;quot; and Toastty as your &amp;quot;inner loop.&amp;quot;&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://github.com/figelwump/toastty/releases/tag/v0.10.0"&gt;Full release notes on GitHub&lt;/a&gt;&lt;/p&gt;</description>
+            <enclosure url="https://github.com/figelwump/toastty/releases/download/v0.10.0/Toastty-0.10.0.dmg" length="42622382" type="application/x-apple-diskimage" sparkle:version="44" sparkle:shortVersionString="0.10.0" sparkle:minimumSystemVersion="14.0" sparkle:edSignature="jT3Edt6E/iSXmuN30x56ypx/gppabVmis92iuDZvU02xiBwgqIlBphYK4CusKINgbr538xVrjY397gnubtniAQ==" />
+        </item>
+        <item>
             <title>Version 0.9.2</title>
             <pubDate>Fri, 16 Oct 2026 17:02:52 +0000</pubDate>
             <link>https://github.com/figelwump/toastty/releases/tag/v0.9.2</link>
