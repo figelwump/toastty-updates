@@ -6,6 +6,15 @@
         <description>Toastty Sparkle update feed.</description>
         <language>en</language>
         <item>
+            <title>Version 0.10.1</title>
+            <pubDate>Thu, 26 Nov 2026 22:59:28 +0000</pubDate>
+            <link>https://github.com/figelwump/toastty/releases/tag/v0.10.1</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/figelwump/toastty/releases</sparkle:fullReleaseNotesLink>
+            <description>&lt;ul&gt;&lt;li&gt;Fixed a crash that could occur when opening a link in Toastty’s browser.&lt;/li&gt;&lt;li&gt;Review the Coordinator’s daily offers as cards on Mac or iPhone. Mark each offer Yes or Skip, then send your answers together.&lt;/li&gt;&lt;li&gt;On iPhone, reconnecting shows in the chat header. The transcript stays in place and you can keep editing your draft.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://github.com/figelwump/toastty/releases/tag/v0.10.1"&gt;Full release notes on GitHub&lt;/a&gt;&lt;/p&gt;</description>
+            <enclosure url="https://github.com/figelwump/toastty/releases/download/v0.10.1/Toastty-0.10.1.dmg" length="44104715" type="application/x-apple-diskimage" sparkle:version="45" sparkle:shortVersionString="0.10.1" sparkle:minimumSystemVersion="14.0" sparkle:edSignature="m9CUg78NIkIJB2jlMfmfEo32r8etP9SRoS4GIJ4g7ddXuZ3ne+6GEyRZ4xoK49tdawqmm1A9MJkk9GzzTTSQCw==" />
+        </item>
+        <item>
             <title>Version 0.10.0</title>
             <pubDate>Mon, 23 Nov 2026 06:24:29 +0000</pubDate>
             <link>https://github.com/figelwump/toastty/releases/tag/v0.10.0</link>
