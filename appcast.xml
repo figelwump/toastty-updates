@@ -6,6 +6,15 @@
         <description>Toastty Sparkle update feed.</description>
         <language>en</language>
         <item>
+            <title>Version 0.10.2</title>
+            <pubDate>Mon, 07 Dec 2026 04:41:36 +0000</pubDate>
+            <link>https://github.com/figelwump/toastty/releases/tag/v0.10.2</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/figelwump/toastty/releases</sparkle:fullReleaseNotesLink>
+            <description>&lt;ul&gt;&lt;li&gt;Coordinator cards for questions, reviews, stopped tasks and permission requests. Review proof, merge, approve and reply right from the card. Mac and iOS support!&lt;/li&gt;&lt;li&gt;Compact pending cards shown pinned to coordinator message field so you don&amp;#x27;t lose track of them.&lt;/li&gt;&lt;li&gt;On iPhone, Coordinator history is available sooner when you reopen a chat, waiting cards return after the keyboard closes, and cards you reply to on Mac clear on iPhone. The task sheet shows parent and child tasks.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://github.com/figelwump/toastty/releases/tag/v0.10.2"&gt;Full release notes on GitHub&lt;/a&gt;&lt;/p&gt;</description>
+            <enclosure url="https://github.com/figelwump/toastty/releases/download/v0.10.2/Toastty-0.10.2.dmg" length="48437379" type="application/x-apple-diskimage" sparkle:version="46" sparkle:shortVersionString="0.10.2" sparkle:minimumSystemVersion="14.0" sparkle:edSignature="WvGcIemhLfdYEB6UsKSV5VUawp5+PvVSCO5avKBPNMyFU3rdINOfnLUXAKRgfMy8ascsx+Octoz6DHStRhL4Cw==" />
+        </item>
+        <item>
             <title>Version 0.10.1</title>
             <pubDate>Thu, 26 Nov 2026 22:59:28 +0000</pubDate>
             <link>https://github.com/figelwump/toastty/releases/tag/v0.10.1</link>
